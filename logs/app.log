@@ -1,0 +1,15 @@
+[2026-05-20T07:42:46.977Z] [INFO] Server started
+[2026-05-20T07:42:46.985Z] [INFO] User logged in
+[2026-05-20T07:42:46.985Z] [WARN] Invalid password attempt
+[2026-05-20T07:42:46.985Z] [ERROR] Database connection failed
+[2026-05-20T07:42:46.986Z] [ERROR] File not found
+[2026-05-20T07:44:25.177Z] [INFO] Server started
+[2026-05-20T07:44:25.184Z] [INFO] User logged in
+[2026-05-20T07:44:25.185Z] [WARN] Invalid password attempt
+[2026-05-20T07:44:25.185Z] [ERROR] Database connection failed
+[2026-05-20T07:44:25.185Z] [ERROR] File not found
+[2026-05-20T07:45:48.617Z] [INFO] Server started
+[2026-05-20T07:45:48.625Z] [INFO] User logged in
+[2026-05-20T07:45:48.625Z] [WARN] Invalid password attempt
+[2026-05-20T07:45:48.626Z] [ERROR] Database connection failed
+[2026-05-20T07:45:48.626Z] [ERROR] File not found

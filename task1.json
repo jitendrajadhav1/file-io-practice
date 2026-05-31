@@ -1,0 +1,7 @@
+{
+    "users":[
+        {"id": 1, "name": "Jitendra", "city": "Pune"},
+        {"id": 2, "name": "Hrishi", "city": "Kolhapur"},
+        {"id": 3, "name": "Harshal", "city": "Nashik"}
+    ]
+}
